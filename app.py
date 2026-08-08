@@ -69,8 +69,7 @@ if st.button("🔮 Predict Salary"):
     prediction = model.predict(new_employee)
 
     # Convert NumPy value to normal Python number
-    salary = float(prediction[0])
-
+    salary = prediction.item()
     # Display result
     st.success(
         f"💰 Predicted Salary: ₹{salary:,.2f}"
